@@ -7,7 +7,10 @@
 - Run()
 	- creates menu and game Controller objects, and assigns the menu as the active Controller.
 	- Initialises the SDL window and renderer
-	- Starts game loop. Calls Draw() in every iteration, and increases the timeAccumulator counter using SDL_GetTicks();.
+	- Starts game loop. Calls Draw() and Input() in every iteration, and increases the timeAccumulator counter using SDL_GetTicks();.
+
+- Input()
+	- Processes keyboard input. Currently outputs a message when any key is pressed, and closes the program if the Escape key is pressed.
 
 - Update()
 	- Calls the update function of the currently active Controller. Checks if the current Controller is still in the foreground. If it isn’t, it switches the two Controllers by calling ToggleMenu()
